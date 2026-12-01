@@ -1,1 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">LinkedIn</div>
+    </header>
 
+    <main class="main">
+        <section class="login-section" aria-labelledby="login-heading">
+            <h1 id="login-heading">Sign in</h1>
+            <p class="subtitle">Stay updated on your professional world</p>
+            
+            <form id="login-form" novalidate>
+                <div class="social-buttons">
+                    <button type="button" class="social-btn" aria-label="Continue with Google">Continue with Google</button>
+                    <button type="button" class="social-btn" aria-label="Sign in with Apple">Sign in with Apple</button>
+                </div>
+                
+                <div class="divider">or</div>
+                
+                <div class="input-group">
+                    <label for="email" class="visually-hidden">Email or phone</label>
+                    <input type="text" id="email" placeholder="Email or phone" required aria-required="true">
+                </div>
+                
+                <div class="input-group">
+                    <label for="password" class="visually-hidden">Password</label>
+                    <input type="password" id="password" placeholder="Password" required aria-required="true">
+                    <button type="button" id="toggle-password" class="show-password" aria-label="Show password">show</button>
+                </div>
+                
+                <a href="#" class="forgot-password">Forgot password?</a>
+                
+                <div class="checkbox-group">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Keep me logged in</label>
+                </div>
+                
+                <button type="submit" class="submit-btn">Sign in</button>
+            </form>
+            <p class="join-now">New to LinkedIn? <a href="#">Join now</a></p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>LinkedIn © 2026</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
